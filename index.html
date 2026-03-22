@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – SmartSoilMapper</title>
+  <style>
+    :root {
+      --green:   #2E7D32;
+      --blue:    #1565C0;
+      --dark:    #212121;
+      --muted:   #666;
+      --bg:      #f9fafb;
+      --card:    #ffffff;
+      --border:  #e0e0e0;
+      --radius:  10px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #1b5e20 0%, #2E7D32 60%, #388e3c 100%);
+      color: #fff;
+      text-align: center;
+      padding: 56px 24px 48px;
+    }
+    header .emoji { font-size: 56px; display: block; margin-bottom: 12px; }
+    header h1 { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header .subtitle { font-size: 1rem; opacity: .85; margin-top: 6px; }
+    header .meta { font-size: 0.85rem; opacity: .7; margin-top: 10px; }
+
+    /* ── Layout ── */
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+
+    /* ── Section card ── */
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.06);
+    }
+    .section h2 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--green);
+      border-left: 4px solid var(--green);
+      padding-left: 12px;
+      margin-bottom: 16px;
+    }
+    .section h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--blue);
+      margin: 20px 0 8px;
+    }
+    .section p { margin-bottom: 12px; color: #333; }
+    .section p:last-child { margin-bottom: 0; }
+
+    /* ── Lists ── */
+    ul {
+      padding-left: 24px;
+      margin-bottom: 12px;
+    }
+    ul li { margin-bottom: 6px; color: #333; }
+    ul li::marker { color: var(--green); }
+
+    /* ── Chip / badge ── */
+    .chip {
+      display: inline-block;
+      background: #e8f5e9;
+      color: var(--green);
+      border: 1px solid #a5d6a7;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      margin: 2px 4px 2px 0;
+    }
+    .chip.blue { background: #e3f2fd; color: var(--blue); border-color: #90caf9; }
+
+    /* ── Permission table ── */
+    .perm-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.93rem; }
+    .perm-table th { background: #f1f8e9; color: var(--green); text-align: left; padding: 8px 12px; border-bottom: 2px solid #c8e6c9; }
+    .perm-table td { padding: 8px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+    .perm-table tr:last-child td { border-bottom: none; }
+    .perm-table code { background: #f5f5f5; border-radius: 4px; padding: 1px 6px; font-size: 0.85em; color: #c62828; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 32px 16px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--green); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* ── TOC ── */
+    .toc { background: #f1f8e9; border: 1px solid #c8e6c9; border-radius: var(--radius); padding: 20px 28px; margin-bottom: 28px; }
+    .toc h2 { font-size: 0.95rem; color: var(--green); font-weight: 700; margin-bottom: 10px; border: none; padding: 0; }
+    .toc ol { padding-left: 20px; }
+    .toc ol li { margin-bottom: 4px; }
+    .toc a { color: var(--green); text-decoration: none; font-size: 0.92rem; }
+    .toc a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .section { padding: 20px 18px; }
+      header h1 { font-size: 1.6rem; }
+      .perm-table { font-size: 0.82rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="emoji">🌱</span>
+  <h1>SmartSoilMapper</h1>
+  <p class="subtitle">Precision Agriculture Tool &mdash; Developed at IIT Kharagpur</p>
+  <p class="meta">Privacy Policy &nbsp;|&nbsp; Effective: March 22, 2026 &nbsp;|&nbsp; Last Updated: March 22, 2026</p>
+</header>
+
+<main>
+
+  <!-- TOC -->
+  <nav class="toc">
+    <h2>📋 Table of Contents</h2>
+    <ol>
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#information">Information We Collect</a></li>
+      <li><a href="#use">How We Use Your Information</a></li>
+      <li><a href="#storage">Data Storage &amp; Retention</a></li>
+      <li><a href="#sharing">Data Sharing &amp; Third Parties</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#rights">Your Rights</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <section class="section" id="introduction">
+    <h2>1. Introduction</h2>
+    <p>SmartSoilMapper (&ldquo;the App&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) is a precision-agriculture mobile application developed at the <strong>Indian Institute of Technology Kharagpur (IIT Kharagpur)</strong>. The App enables agricultural researchers, farmers, and field technicians to collect, store, and analyse soil health data using a Wi-Fi-connected Cone Penetrometer device.</p>
+    <p>This Privacy Policy explains what information we collect, why we collect it, how it is stored, and your rights with respect to that information. By using SmartSoilMapper you agree to the practices described in this policy.</p>
+  </section>
+
+  <!-- 2 -->
+  <section class="section" id="information">
+    <h2>2. Information We Collect</h2>
+
+    <h3>2.1 Location Data</h3>
+    <p>The App requests access to your device&rsquo;s GPS / location services for the following purposes:</p>
+    <ul>
+      <li>Tagging soil sample readings with precise geographic coordinates (latitude and longitude).</li>
+      <li>Displaying your current position on the in-app Google Map.</li>
+      <li>Building a spatial soil-health database tied to real-world field locations.</li>
+    </ul>
+    <p>Location data is collected <strong>only while the App is actively in use</strong> and a scan is being performed. We do not collect location data in the background.</p>
+
+    <h3>2.2 Sensor Data</h3>
+    <p>When connected to a Cone Penetrometer device over the local Wi-Fi network, the App receives and stores:</p>
+    <ul>
+      <li>Soil compaction index / cone penetration resistance (CI) in <strong>kg</strong></li>
+      <li>Penetration depth in <strong>mm</strong></li>
+      <li>Device battery voltage (V) and percentage (%)</li>
+      <li>GPS coordinates broadcast by the penetrometer device</li>
+      <li>Timestamp of each reading (Unix epoch milliseconds)</li>
+    </ul>
+    <p>All sensor data is received over a <strong>local Wi-Fi connection</strong>. No sensor data is transmitted to external servers.</p>
+
+    <h3>2.3 User-Created Content</h3>
+    <p>The App allows you to create and name <em>Projects</em> to organise your fieldwork. Project titles, creation timestamps, and associated scan records are stored locally on your device.</p>
+
+    <h3>2.4 Device Permissions</h3>
+    <table class="perm-table">
+      <thead>
+        <tr><th>Permission</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code></td><td>Obtain GPS coordinates for soil sample tagging and map display.</td></tr>
+        <tr><td><code>INTERNET</code></td><td>Render Google Maps tiles; communicate with the penetrometer over its local Wi-Fi hotspot.</td></tr>
+        <tr><td><code>ACCESS_NETWORK_STATE</code><br><code>ACCESS_WIFI_STATE</code></td><td>Detect Wi-Fi connectivity status.</td></tr>
+        <tr><td><code>WAKE_LOCK</code></td><td>Prevent the device from sleeping during an active scan session.</td></tr>
+      </tbody>
+    </table>
+    <p>We do <strong>not</strong> request access to your contacts, camera, microphone, call logs, or any other personal data.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="section" id="use">
+    <h2>3. How We Use Your Information</h2>
+    <p>We use the information collected <strong>solely</strong> to provide the core functionality of SmartSoilMapper:</p>
+    <ul>
+      <li>Displaying real-time sensor readings (load, depth, battery) on the main screen.</li>
+      <li>Pinning geo-tagged soil samples as markers on the interactive Google Map.</li>
+      <li>Persisting project and scan records in the on-device SQLite database for later review.</li>
+      <li>Generating soil analysis summaries and agronomic recommendations on the Results screen.</li>
+      <li>Exporting or reviewing historical project data across sessions.</li>
+    </ul>
+    <p>We do <strong>not</strong> use your data for advertising, profiling, or any purpose unrelated to soil-data management.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="section" id="storage">
+    <h2>4. Data Storage &amp; Retention</h2>
+    <p>All data collected by SmartSoilMapper is stored <strong>exclusively on your device</strong> using SQLite. The database contains the following tables:</p>
+    <ul>
+      <li><span class="chip">project</span> — project ID, title, and creation timestamp.</li>
+      <li><span class="chip">soil_ci</span> — cone penetrometer readings linked to a project (latitude, longitude, depth, CI, timestamp).</li>
+      <li><span class="chip">soil_depth</span> — depth-profile scan records (x, y coordinates, depth, timestamp).</li>
+      <li><span class="chip">boundary</span> — user-defined field boundary polygons (serialised coordinate strings).</li>
+    </ul>
+    <p>Data is retained until you delete the App or explicitly delete a project / record within the App. <strong>No data leaves your device through the App.</strong></p>
+  </section>
+
+  <!-- 5 -->
+  <section class="section" id="sharing">
+    <h2>5. Data Sharing &amp; Third Parties</h2>
+
+    <h3>5.1 Google Maps SDK</h3>
+    <p>The App uses the <strong>Google Maps SDK for Android</strong> to render map tiles and display location markers. When the map is visible, your device contacts Google&rsquo;s servers to download map imagery. This is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. Your soil sample coordinates are displayed client-side only and are <strong>not</strong> transmitted to Google.</p>
+
+    <h3>5.2 Local Device Network</h3>
+    <p>Communication with the Cone Penetrometer device occurs entirely over the device&rsquo;s local Wi-Fi Access Point (<code>192.168.4.1:81</code>). This connection is <strong>not routed through the internet</strong>. An authentication handshake (shared secret) is used to verify the device before data transmission begins.</p>
+
+    <h3>5.3 No Third-Party Analytics</h3>
+    <p>SmartSoilMapper does <strong>not</strong> integrate any analytics SDK, crash-reporting service, advertising network, or social-media SDK. No telemetry data is collected or transmitted.</p>
+
+    <h3>5.4 Research Use</h3>
+    <p>If you are using the App as part of research conducted at IIT Kharagpur or a partner institution, aggregated and anonymised soil datasets may be used for academic publications. Any such use will be governed by your institution&rsquo;s data-governance policies, and personally identifiable information (if any) will not be disclosed.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="section" id="security">
+    <h2>6. Security</h2>
+    <p>We implement the following measures to protect your data:</p>
+    <ul>
+      <li><strong>Device authentication:</strong> the App sends a shared secret before the penetrometer begins streaming data.</li>
+      <li><strong>Local-only storage:</strong> all project and scan data is stored in an on-device SQLite database not accessible to other apps (Android sandbox).</li>
+      <li><strong>Network scope:</strong> cleartext traffic is enabled only for communication with the penetrometer on its local hotspot network (<code>192.168.4.1</code>).</li>
+    </ul>
+    <p>Because data is stored on your device, we recommend you secure your device with a PIN / biometric lock and keep the operating system up to date.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="section" id="children">
+    <h2>7. Children&rsquo;s Privacy</h2>
+    <p>SmartSoilMapper is a professional agricultural tool intended for users aged <strong>18 and above</strong>. We do not knowingly collect personal information from children under 13. If you believe a child has used the App, please contact us so we can assist with data deletion.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="section" id="rights">
+    <h2>8. Your Rights</h2>
+    <p>Because all data is stored locally on your device, you have complete control over it:</p>
+    <ul>
+      <li><strong>Access:</strong> view all stored projects and scans within the App at any time.</li>
+      <li><strong>Deletion:</strong> delete individual projects, scans, or all App data by uninstalling the App or using the in-app delete options.</li>
+      <li><strong>Portability:</strong> data is stored in a standard SQLite file; advanced users may access it directly via Android ADB on a rooted device.</li>
+    </ul>
+    <p>There is no account system, so there is no remote account to deactivate or request erasure from.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="section" id="changes">
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy to reflect changes in the App&rsquo;s functionality or applicable law. When we do, we will update the &ldquo;Last Updated&rdquo; date above. Continued use of the App after changes are posted constitutes your acceptance of the revised policy. For significant changes we will display an in-app notification.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="section" id="contact">
+    <h2>10. Contact Us</h2>
+    <p>If you have questions or concerns about this Privacy Policy or your data, please contact:</p>
+    <ul>
+      <li><strong>Institution:</strong> Indian Institute of Technology Kharagpur</li>
+      <li><strong>App Package:</strong> <code>in.ac.iitkgp.soilmapper</code></li>
+      <li><strong>Platform:</strong> Android (Kotlin Multiplatform / Compose Multiplatform)</li>
+      <li><strong>Website:</strong> <a href="https://www.iitkgp.ac.in" target="_blank" rel="noopener">https://www.iitkgp.ac.in</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 IIT Kharagpur &mdash; SmartSoilMapper. All rights reserved.</p>
+  <p style="margin-top:6px;"><a href="https://github.com/fmp-iitkgp/SmartSoilMapper" target="_blank" rel="noopener">GitHub Repository</a></p>
+</footer>
+
+</body>
+</html>
